@@ -84,7 +84,7 @@ export default function LandingPage() {
           href: "#reservation",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/grilled-vegetables-served-with-lavash-species_114579-2007.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/grilled-vegetables-served-with-lavash-species_114579-2007.jpg?_wi=1"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -154,7 +154,7 @@ export default function LandingPage() {
           description: "A welcoming space for every celebration.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/female-chef-preparing-dish_23-2148763223.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/female-chef-preparing-dish_23-2148763223.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -170,13 +170,13 @@ export default function LandingPage() {
           id: "p1",
           name: "Chicken Biryani",
           price: "₹250",
-          imageSrc: "http://img.b2bpic.net/free-photo/steaming-hot-chicken-biryani-skillet_84443-72360.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/steaming-hot-chicken-biryani-skillet_84443-72360.jpg?_wi=1",
         },
         {
           id: "p2",
           name: "Butter Chicken",
           price: "₹280",
-          imageSrc: "http://img.b2bpic.net/free-photo/pita-rice-traditional-indian-food_23-2148294992.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pita-rice-traditional-indian-food_23-2148294992.jpg?_wi=1",
         },
         {
           id: "p3",
@@ -226,7 +226,7 @@ export default function LandingPage() {
           description: "Wok-tossed flavors from the Orient.",
           bentoComponent: "reveal-icon",
           icon: Award,
-          imageSrc: "http://img.b2bpic.net/free-photo/grilled-vegetables-served-with-lavash-species_114579-2007.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/grilled-vegetables-served-with-lavash-species_114579-2007.jpg?_wi=2",
           imageAlt: "Chef working together in a professional kitchen",
         },
         {
@@ -234,7 +234,7 @@ export default function LandingPage() {
           description: "Smoky, marinated goodness.",
           bentoComponent: "reveal-icon",
           icon: Flame,
-          imageSrc: "http://img.b2bpic.net/free-photo/female-chef-preparing-dish_23-2148763223.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-chef-preparing-dish_23-2148763223.jpg?_wi=2",
           imageAlt: "Chef working together in a professional kitchen",
         },
         {
@@ -242,7 +242,7 @@ export default function LandingPage() {
           description: "Refresh your palate.",
           bentoComponent: "reveal-icon",
           icon: Coffee,
-          imageSrc: "http://img.b2bpic.net/free-photo/steaming-hot-chicken-biryani-skillet_84443-72360.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/steaming-hot-chicken-biryani-skillet_84443-72360.jpg?_wi=2",
           imageAlt: "Chef working together in a professional kitchen",
         },
         {
@@ -250,7 +250,7 @@ export default function LandingPage() {
           description: "Sweet endings.",
           bentoComponent: "reveal-icon",
           icon: IceCream,
-          imageSrc: "http://img.b2bpic.net/free-photo/pita-rice-traditional-indian-food_23-2148294992.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/pita-rice-traditional-indian-food_23-2148294992.jpg?_wi=2",
           imageAlt: "Chef working together in a professional kitchen",
         },
       ]}
@@ -316,7 +316,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-friends-having-cocktails_23-2150244975.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/grilled-vegetables-served-with-lavash-species_114579-2007.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/grilled-vegetables-served-with-lavash-species_114579-2007.jpg?_wi=3",
           imageAlt: "restaurant ambience low light luxury",
         },
         {
@@ -334,7 +334,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/kiwi-cocktail-wooden-board-lemon-sugar-syrop-ice-side-view_141793-3758.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/female-chef-preparing-dish_23-2148763223.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/female-chef-preparing-dish_23-2148763223.jpg?_wi=3",
           imageAlt: "restaurant ambience low light luxury",
         },
       ]}
